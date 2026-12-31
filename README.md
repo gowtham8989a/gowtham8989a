@@ -9,7 +9,7 @@
 
 - Focused on **deep learning & medical imaging**, building computer vision pipelines from training to deployment.
 - Experienced in **full-stack web development**, connecting modern frontend interfaces with robust backend APIs and databases.
-- Presented a research paper on **AI-powered disease detection** at **ICAITSC 2026**.
+- Presented a research paper on **AI-powered disease detection** .
 
 ## Featured Projects
 
