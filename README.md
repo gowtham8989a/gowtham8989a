@@ -36,7 +36,7 @@
 ## Connect
 
 - **LinkedIn:** [Add your LinkedIn URL]
-- **Portfolio:** [Add your Portfolio URL]
+- **Portfolio:** [https://gowtham8989a.github.io/my-portfolio/]
 - **Email:** [Add your Email address]
 
 ---
