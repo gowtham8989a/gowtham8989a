@@ -16,7 +16,7 @@
 | Project | Stack | Highlight |
 | --- | --- | --- |
 | [Eye Disease Prediction System (IDSS)](https://github.com/gowtham8989a/eye-disease-prediction-system) | Python, PyTorch, TensorFlow/Keras, EfficientNet-B3, Flask | Multi-class classification (cataract, glaucoma, diabetic retinopathy, normal) with 99.79% test accuracy; presented at ICAITSC 2026. |
-| [Content Discovery Application](https://github.com/gowtham8989a/Content-discovery-) | React, REST APIs | Frontend web app for searching, exploring, and filtering dynamic content. |
+| [Content Discovery Application](https://github.com/gowtham8989a/content-discovery-app) | React, REST APIs | Frontend web app for searching, exploring, and filtering dynamic content. |
 | DOT-MART (Supermarket Management System) | React, Spring Boot, MySQL | Full-stack supermarket management web application with complete frontend-backend and database integration. |
 
 ## Tech Stack
