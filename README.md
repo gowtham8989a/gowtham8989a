@@ -1,6 +1,9 @@
-# Hi, I'm Gowtham
-
-CS Student building AI/ML systems and full-stack web applications.
+<div align="center">
+  <h1>Hi, I'm Gowtham</h1>
+  <a href="https://github.com/gowtham8989a">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=620&lines=AI%2FML+Developer+%7C+Medical+Imaging;Full-Stack+Web+Developer+(React+%2B+Spring+Boot);Research+Presenter+%40+ICAITSC+2026" alt="Typing SVG" />
+  </a>
+</div>
 
 ## About Me
 
@@ -23,8 +26,25 @@ CS Student building AI/ML systems and full-stack web applications.
 - **Backend & Database:** Spring Boot, Flask, MySQL, REST APIs
 - **Tools:** Git, GitHub
 
+## GitHub Stats
+
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=gowtham8989a&show_icons=true&theme=transparent&hide_border=true" alt="Gowtham's GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gowtham8989a&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" />
+</div>
+
 ## Connect
 
 - **LinkedIn:** [Add your LinkedIn URL]
 - **Portfolio:** [Add your Portfolio URL]
 - **Email:** [Add your Email address]
+
+---
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gowtham8989a/gowtham8989a/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gowtham8989a/gowtham8989a/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/gowtham8989a/gowtham8989a/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
